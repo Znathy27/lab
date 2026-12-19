@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Student GPA Calculator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Student GPA calculator</h1>
+  <p class="sub">Enter your details, tick your courses, add your marks, then calculate.</p>
+
+  <fieldset>
+    <legend>Student</legend>
+    <div class="row">
+      <div><label for="name">Full name</label><input id="name" type="text" autocomplete="name"></div>
+      
+    <br><div><label for="sid">Student ID</label><input id="sid" type="text"></div>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Courses and marks (out of 100)</legend>
+    <div id="courses"></div>
+  </fieldset>
+
+  <div class="err" id="err" role="alert"></div>
+  <button id="calc" type="button">Calculate GPA</button>
+
+  <fieldset id="result" style="display:none;margin-top:24px">
+    <legend>Result</legend>
+    <div id="who"></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Course</th><th>Credits</th><th>Mark</th><th>Grade</th><th>Points</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <div class="gpa" id="gpa"></div>
+    <div class="sub" id="gpaNote"></div>
+  </fieldset>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
